@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Abdulxamid — Nikoh To'yi · 6 Iyun 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Scheherazade+New:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600&family=Pinyon+Script&display=swap" rel="stylesheet"/>
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+
+:root{
+  --blue-deep:   #3e5845;
+  --blue-mid:    #5e7865;
+  --blue-light:  #8aa890;
+  --blue-pale:   #c0d4c5;
+  --blue-wash:   #edf2ee;
+  --leaf-dark:   #4a6850;
+  --leaf-mid:    #6a8870;
+  --gold:        #b89848;
+  --gold-light:  #d4b86a;
+  --gold-pale:   #f0dfa8;
+  --bg:          #f3efe6;
+  --white:       #ffffff;
+  --text-dark:   #2a3228;
+  --text-mid:    #485848;
+  --text-light:  #7a9280;
+  --text-gold:   #8a7030;
+}
+
+html{scroll-behavior:smooth;}
+body{
+  background: var(--bg);
+  background-image:
+    radial-gradient(ellipse 70% 50% at 20% 10%, rgba(140,185,215,.12) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 90%, rgba(140,185,215,.10) 0%, transparent 60%);
+  font-family:'Scheherazade New','Amiri',serif;
+  font-weight:400;
+  color:var(--text-dark);
+  overflow-x:hidden;
+  min-height:100vh;
+  -webkit-tap-highlight-color:transparent;
+  -webkit-font-smoothing:antialiased;
+}
+*{touch-action:manipulation;}
+
+::-webkit-scrollbar{width:5px;}
+::-webkit-scrollbar-track{background:var(--bg);}
+::-webkit-scrollbar-thumb{background:var(--blue-pale);border-radius:3px;}
+
+/* ─── PAGE WRAPPER ─── */
+.page{
+  max-width:660px;
+  margin:0 auto;
+  padding:36px 16px 60px;
+  display:flex;
+  flex-direction:column;
+  gap:24px;
+}
+
+/* ─── CARD BASE ─── */
+.card{
+  background:var(--white);
+  border-radius:4px;
+  border:1px solid rgba(184,152,72,.2);
+  box-shadow:0 4px 40px rgba(58,106,138,.08), 0 1px 4px rgba(58,106,138,.06);
+  overflow:visible;
+  position:relative;
+  opacity:0;
+  transform:translateY(28px);
+  transition:opacity .7s ease, transform .7s ease;
+}
+.card.visible{opacity:1;transform:translateY(0);}
+
+/* ══════════════════════════════════
+   SECTION 1 — MAIN INVITATION CARD
+══════════════════════════════════ */
+.main-card{
+  position:relative;
+  overflow:hidden;
+  padding:0;
+}
+
+/* Watercolor background wash */
+.main-card::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(ellipse 80% 60% at 15% 15%, rgba(140,185,215,.18) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 55% at 85% 85%, rgba(140,185,215,.15) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 40% at 85% 10%, rgba(140,185,215,.08) 0%, transparent 50%),
+    #ffffff;
+  z-index:0;
+}
+
+/* Gold border frame */
+.gold-frame{
+  position:absolute;
+  inset:28px;
+  border:1px solid rgba(184,152,72,.5);
+  z-index:2;
+  pointer-events:none;
+}
+.gold-frame::before{
+  content:'';
+  position:absolute;
+  inset:4px;
+  border:1px solid rgba(184,152,72,.2);
+}
+
+/* Corner diamond ornaments — main card */
+.frame-corner{
+  position:absolute;
+  width:14px;
+  height:14px;
+  background:var(--gold);
+  transform:rotate(45deg);
+  z-index:3;
+}
+.frame-corner.tl{top:21px;left:21px;}
+.frame-corner.tr{top:21px;right:21px;}
+.frame-corner.bl{bottom:21px;left:21px;}
+.frame-corner.br{bottom:21px;right:21px;}
+
+/* ── Corner bracket lines — all non-main cards ── */
+.card:not(.main-card)::before{
+  content:'';
+  position:absolute;
+  inset:12px;
+  pointer-events:none;
+  z-index:2;
+  background-image:
+    /* TL-H */ linear-gradient(rgba(184,152,72,.52),rgba(184,152,72,.52)),
+    /* TL-V */ linear-gradient(rgba(184,152,72,.52),rgba(184,152,72,.52)),
+    /* TR-H */ linear-gradient(rgba(184,152,72,.52),rgba(184,152,72,.52)),
+    /* TR-V */ linear-gradient(rgba(184,152,72,.52),rgba(184,152,72,.52)),
+    /* BR-H */ linear-gradient(rgba(184,152,72,.52),rgba(184,152,72,.52)),
+    /* BR-V */ linear-gradient(rgba(184,152,72,.52),rgba(184,152,72,.52)),
+    /* BL-H */ linear-gradient(rgba(184,152,72,.52),rgba(184,152,72,.52)),
+    /* BL-V */ linear-gradient(rgba(184,152,72,.52),rgba(184,152,72,.52));
+  background-size:
+    28px 1px, 1px 28px,
+    28px 1px, 1px 28px,
+    28px 1px, 1px 28px,
+    28px 1px, 1px 28px;
+  background-position:
+    0 0,     0 0,
+    100% 0,  100% 0,
+    100% 100%,100% 100%,
+    0 100%,  0 100%;
+  background-repeat:no-repeat;
+}
+
+/* ── Corner diamond ornaments — all non-main cards ── */
+.card-corner{
+  position:absolute;
+  width:10px;
+  height:10px;
+  background:var(--gold);
+  transform:rotate(45deg);
+  z-index:4;
+  pointer-events:none;
+}
+.card-corner.tl{top:7px;left:7px;}
+.card-corner.tr{top:7px;right:7px;}
+.card-corner.bl{bottom:7px;left:7px;}
+.card-corner.br{bottom:7px;right:7px;}
+
+
+/* Main card content */
+.main-content{
+  position:relative;
+  z-index:5;
+  padding:80px 80px 70px;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:0;
+}
+
+@media(max-width:500px){
+  .main-content{padding:56px 28px 52px;}
+  .gold-frame{inset:16px;}
+  .frame-corner.tl{top:9px;left:9px;}
+  .frame-corner.tr{top:9px;right:9px;}
+  .frame-corner.bl{bottom:9px;left:9px;}
+  .frame-corner.br{bottom:9px;right:9px;}
+  .frame-corner{width:10px;height:10px;}
+}
+
+/* Bismillah */
+.bismillah{
+  font-family:'Amiri',serif;
+  font-size:clamp(1.3rem,5vw,2rem);
+  font-weight:700;
+  color:var(--text-gold);
+  direction:rtl;
+  unicode-bidi:embed;
+  margin-bottom:1.4rem;
+  line-height:1.6;
+  text-shadow:0 1px 10px rgba(184,152,72,.25);
+}
+
+/* Ornament line */
+.gold-ornament{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  width:100%;
+  max-width:320px;
+  margin:0 auto;
+}
+.gold-ornament .line{
+  flex:1;
+  height:1px;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
+}
+
+.invite-label{
+  font-family:'Scheherazade New','Amiri',serif;
+  font-weight:400;
+  font-size:.75rem;
+  letter-spacing:.35em;
+  color:var(--text-light);
+  text-transform:uppercase;
+  margin:1.2rem 0 .6rem;
+}
+
+.invite-name{
+  font-family:'Shelles','Snell Roundhand','Pinyon Script',cursive;
+  font-size:clamp(4rem,13vw,7rem);
+  font-weight:400;
+  color:var(--blue-deep);
+  line-height:1.05;
+  text-shadow:0 3px 24px rgba(58,106,138,.18);
+  margin-bottom:.2rem;
+}
+
+.invite-event{
+  font-family:'Amiri',serif;
+  font-style:italic;
+  font-size:clamp(1rem,2.8vw,1.3rem);
+  color:var(--text-light);
+  letter-spacing:.15em;
+  margin-bottom:1.6rem;
+}
+
+.invite-body{
+  font-family:'Amiri',serif;
+  font-style:italic;
+  font-size:clamp(1.1rem,3vw,1.4rem);
+  color:var(--text-mid);
+  line-height:2.1;
+  margin:1.4rem 0;
+}
+.invite-body strong{
+  font-style:normal;
+  font-family:'Amiri',serif;
+  font-weight:700;
+  color:var(--text-dark);
+}
+.invite-body .name-highlight{
+  font-style:normal;
+  font-family:'Shelles','Snell Roundhand','Pinyon Script',cursive;
+  font-weight:400;
+  color:var(--blue-deep);
+  font-size:1.3em;
+}
+
+.date-block{
+  margin:1rem 0;
+  padding:.8rem 1.6rem;
+  border:1px solid rgba(184,152,72,.35);
+  background:rgba(184,152,72,.04);
+}
+.date-block .date-main{
+  font-family:'Scheherazade New','Amiri',serif;
+  font-weight:600;
+  font-size:clamp(1rem,3vw,1.25rem);
+  color:var(--text-dark);
+  letter-spacing:.05em;
+}
+.date-block .date-sub{
+  font-family:'Amiri',serif;
+  font-style:italic;
+  font-size:.95rem;
+  color:var(--text-light);
+  margin-top:.2rem;
+}
+
+.venue-block{
+  margin:.4rem 0 1rem;
+}
+.venue-block .venue-label{
+  font-size:.58rem;
+  letter-spacing:.35em;
+  color:var(--text-light);
+  text-transform:uppercase;
+  margin-bottom:.35rem;
+}
+.venue-block .venue-name{
+  font-family:'Scheherazade New','Amiri',serif;
+  font-size:clamp(.9rem,2.5vw,1.1rem);
+  color:var(--text-dark);
+  letter-spacing:.04em;
+}
+
+.closing{
+  margin-top:1rem;
+  text-align:center;
+}
+.closing-by{
+  font-family:'Amiri',serif;
+  font-style:italic;
+  font-size:.95rem;
+  color:var(--text-light);
+  display:block;
+  margin-bottom:.3rem;
+}
+.closing-name{
+  font-family:'Scheherazade New','Amiri',serif;
+  font-weight:600;
+  font-size:1rem;
+  color:var(--text-dark);
+  letter-spacing:.06em;
+}
+
+/* ══════════════════════════════════
+   COUNTDOWN CARD
+══════════════════════════════════ */
+.cd-card{
+  padding:2rem;
+  text-align:center;
+}
+
+.sec-label{
+  font-size:.58rem;
+  letter-spacing:.4em;
+  color:var(--text-light);
+  text-transform:uppercase;
+  margin-bottom:.4rem;
+  display:block;
+}
+.sec-title{
+  font-family:'Amiri',serif;
+  font-weight:700;
+  font-size:clamp(1.3rem,3.5vw,1.9rem);
+  color:var(--text-dark);
+  margin-bottom:1.6rem;
+}
+
+.countdown{
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+.cd-unit{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
+  background:var(--blue-wash);
+  border:1px solid rgba(90,138,170,.25);
+  border-radius:4px;
+  padding:14px 18px;
+  min-width:68px;
+}
+.cd-num{
+  font-family:'Scheherazade New','Amiri',serif;
+  font-size:1.8rem;
+  font-weight:600;
+  color:var(--blue-deep);
+  line-height:1;
+}
+.cd-lbl{
+  font-size:.55rem;
+  letter-spacing:.25em;
+  color:var(--text-light);
+  text-transform:uppercase;
+}
+.cd-sep{
+  font-size:1.5rem;
+  color:var(--blue-pale);
+  margin-top:14px;
+  line-height:1;
+}
+
+/* ══════════════════════════════════
+   DETAILS CARD
+══════════════════════════════════ */
+.details-head{
+  padding:2rem 2rem .5rem;
+  text-align:center;
+}
+.details-cols{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  border-top:1px solid rgba(184,152,72,.15);
+}
+@media(max-width:480px){
+  .details-cols{grid-template-columns:1fr;}
+}
+.detail-col{
+  padding:1.8rem 1.2rem;
+  text-align:center;
+  border-right:1px solid rgba(184,152,72,.15);
+  transition:background .3s;
+}
+.detail-col:last-child{border-right:none;}
+.detail-col:hover{background:rgba(140,185,215,.05);}
+@media(max-width:480px){
+  .detail-col{border-right:none;border-bottom:1px solid rgba(184,152,72,.15);}
+  .detail-col:last-child{border-bottom:none;}
+}
+.detail-icon{
+  width:40px;height:40px;
+  margin:0 auto .9rem;
+  border:1px solid rgba(90,138,170,.3);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--blue-mid);
+  transition:background .3s, border-color .3s;
+}
+.detail-col:hover .detail-icon{
+  background:rgba(140,185,215,.12);
+  border-color:var(--blue-mid);
+}
+.d-lbl{font-size:.55rem;letter-spacing:.3em;color:var(--text-light);text-transform:uppercase;margin-bottom:.45rem;}
+.d-val{font-family:'Scheherazade New','Amiri',serif;font-weight:500;font-size:clamp(.9rem,2.2vw,1.05rem);color:var(--text-dark);line-height:1.4;}
+.d-sub{font-family:'Amiri',serif;font-style:italic;font-size:.9rem;color:var(--text-light);margin-top:.2rem;}
+
+/* ══════════════════════════════════
+   VENUE CARD
+══════════════════════════════════ */
+.venue-card-layout{
+  display:grid;
+  grid-template-columns:1fr 1.2fr;
+}
+@media(max-width:500px){.venue-card-layout{grid-template-columns:1fr;}}
+.venue-left{
+  padding:2.2rem 1.8rem;
+  display:flex;flex-direction:column;justify-content:center;gap:.9rem;
+  border-right:1px solid rgba(184,152,72,.15);
+}
+@media(max-width:500px){.venue-left{border-right:none;border-bottom:1px solid rgba(184,152,72,.15);}}
+.v-tag{font-size:.58rem;letter-spacing:.4em;color:var(--blue-mid);text-transform:uppercase;}
+.v-name{font-family:'Scheherazade New','Amiri',serif;font-weight:600;font-size:clamp(1rem,2.8vw,1.25rem);color:var(--text-dark);line-height:1.3;}
+.v-addr{font-family:'Amiri',serif;font-style:italic;font-size:1.05rem;color:var(--text-mid);line-height:1.7;}
+.v-link{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:.65rem;letter-spacing:.18em;
+  color:var(--blue-mid);text-decoration:none;text-transform:uppercase;
+  border-bottom:1px solid var(--blue-pale);padding-bottom:2px;
+  transition:color .3s,border-color .3s;
+  width:fit-content;
+  min-height:44px;
+}
+.v-link:hover{color:var(--blue-deep);border-color:var(--blue-mid);}
+.venue-map-area{
+  min-height:240px;
+  background:
+    radial-gradient(ellipse at center, rgba(140,185,215,.12) 0%, transparent 70%),
+    repeating-linear-gradient(0deg,transparent,transparent 34px,rgba(90,138,170,.06) 34px,rgba(90,138,170,.06) 35px),
+    repeating-linear-gradient(90deg,transparent,transparent 34px,rgba(90,138,170,.06) 34px,rgba(90,138,170,.06) 35px),
+    var(--blue-wash);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8rem;
+}
+.map-pin-anim{position:relative;width:48px;height:48px;display:flex;align-items:center;justify-content:center;}
+.map-pin-anim::before,.map-pin-anim::after{
+  content:'';position:absolute;inset:0;border-radius:50%;
+  border:1.5px solid var(--blue-pale);
+  animation:mapRipple 2.5s ease-out infinite;
+}
+.map-pin-anim::after{animation-delay:1.2s;}
+@keyframes mapRipple{0%{transform:scale(.5);opacity:.8;}100%{transform:scale(1.8);opacity:0;}}
+.map-text{font-family:'Scheherazade New','Amiri',serif;font-style:italic;font-size:.82rem;color:var(--text-light);text-align:center;line-height:1.6;}
+
+/* ══════════════════════════════════
+   RSVP CARD
+══════════════════════════════════ */
+.rsvp-head{padding:2rem 2rem 0;text-align:center;}
+.rsvp-body{padding:1.8rem 2rem 2.2rem;}
+@media(max-width:480px){.rsvp-body{padding:1.5rem;}}
+.f-group{margin-bottom:1.2rem;}
+.f-lbl{display:block;font-size:.58rem;letter-spacing:.35em;color:var(--text-light);text-transform:uppercase;margin-bottom:.5rem;}
+.f-input{
+  width:100%;
+  background:var(--blue-wash);
+  border:1px solid rgba(90,138,170,.2);
+  border-radius:4px;
+  padding:.78rem 1rem;
+  font-family:'Amiri',serif;
+  font-size:1.1rem;
+  color:var(--text-dark);
+  outline:none;
+  transition:border-color .3s,background .3s;
+}
+.f-input::placeholder{color:var(--text-light);font-style:italic;}
+.f-input:focus{border-color:var(--blue-mid);background:#fff;}
+.rsvp-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.rsvp-btn{
+  padding:.8rem;
+  border:1.5px solid rgba(90,138,170,.3);
+  background:var(--blue-wash);
+  color:var(--text-mid);
+  font-family:'Scheherazade New','Amiri',serif;
+  font-style:italic;
+  font-size:.88rem;
+  cursor:pointer;
+  border-radius:4px;
+  transition:all .3s;
+  position:relative;
+}
+.rsvp-btn:hover,.rsvp-btn.active{
+  border-color:var(--blue-mid);
+  background:#fff;
+  color:var(--blue-deep);
+  box-shadow:0 3px 16px rgba(90,138,170,.15);
+}
+.rsvp-btn .tick{display:none;margin-right:3px;color:var(--blue-mid);}
+.rsvp-btn.active .tick{display:inline;}
+.submit-btn{
+  width:100%;margin-top:1.4rem;
+  padding:.95rem;
+  background:linear-gradient(135deg,var(--blue-mid),var(--blue-deep));
+  border:none;border-radius:4px;
+  color:#fff;
+  font-family:'Scheherazade New','Amiri',serif;
+  font-size:.92rem;letter-spacing:.1em;
+  cursor:pointer;
+  transition:all .35s;
+}
+.submit-btn:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(58,106,138,.3);}
+.success-wrap{display:none;padding:2.5rem;text-align:center;}
+.success-wrap.show{display:block;}
+.success-ico{
+  width:50px;height:50px;margin:0 auto 1.2rem;
+  border:1.5px solid var(--blue-pale);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;color:var(--blue-mid);
+}
+.success-text{font-family:'Scheherazade New','Amiri',serif;font-style:italic;font-size:1.15rem;color:var(--text-mid);line-height:1.8;}
+.success-text strong{font-style:normal;color:var(--blue-deep);}
+
+/* ══════════════════════════════════
+   FOOTER CARD
+══════════════════════════════════ */
+.footer-card{
+  background:var(--blue-wash);
+  text-align:center;
+  padding:clamp(2.2rem,5vw,3.2rem) 2rem;
+  border:1px solid rgba(90,138,170,.15);
+}
+.footer-mono{
+  font-family:'Shelles','Snell Roundhand','Pinyon Script',cursive;
+  font-size:clamp(3.2rem,12vw,6.5rem);
+  font-weight:400;
+  color:var(--blue-deep);
+  line-height:1.1;
+  text-shadow:0 3px 30px rgba(58,106,138,.2);
+  margin-bottom:.5rem;
+  letter-spacing:.03em;
+}
+.footer-fam{
+  font-family:'Scheherazade New','Amiri',serif;
+  font-size:clamp(.8rem,2.2vw,.95rem);
+  letter-spacing:.3em;
+  color:var(--text-mid);
+  text-transform:uppercase;
+  margin-bottom:.6rem;
+}
+.footer-msg{
+  font-family:'Amiri',serif;
+  font-style:italic;
+  font-size:clamp(.95rem,2.2vw,1.1rem);
+  color:var(--text-light);
+  margin-bottom:1.6rem;
+}
+.footer-stamp{
+  font-size:.55rem;letter-spacing:.35em;
+  color:rgba(90,138,170,.5);text-transform:uppercase;
+}
+
+/* ══════════════════════════════════
+   MOBILE RESPONSIVE
+══════════════════════════════════ */
+@media(max-width:600px){
+  /* Page */
+  .page{padding:20px 10px 48px;gap:16px;}
+
+  /* Main card */
+  .main-content{padding:52px 22px 48px;}
+  .invite-name{font-size:clamp(3rem,14vw,4.5rem);}
+  .invite-body{font-size:clamp(1rem,4vw,1.2rem);line-height:1.9;}
+  .date-block{padding:.65rem 1rem;}
+  .date-block .date-main{font-size:clamp(.9rem,4vw,1.1rem);}
+
+  /* Countdown */
+  .cd-card{padding:1.6rem 1rem;}
+  .countdown{gap:5px;}
+  .cd-unit{padding:10px 12px;min-width:58px;}
+  .cd-num{font-size:1.5rem;}
+  .cd-lbl{font-size:.48rem;letter-spacing:.15em;}
+  .cd-sep{font-size:1.2rem;margin-top:10px;}
+
+  /* Details */
+  .details-head{padding:1.4rem 1rem .4rem;}
+  .details-cols{grid-template-columns:1fr;}
+  .detail-col{padding:1.2rem 1rem;border-right:none;border-bottom:1px solid rgba(184,152,72,.15);}
+  .detail-col:last-child{border-bottom:none;}
+
+  /* Venue */
+  .venue-card-layout{grid-template-columns:1fr;}
+  .venue-left{padding:1.6rem 1.2rem;border-right:none;border-bottom:1px solid rgba(184,152,72,.15);}
+  .venue-map-area{min-height:170px;}
+
+  /* RSVP */
+  .rsvp-head{padding:1.4rem 1rem 0;}
+  .rsvp-body{padding:1.2rem 1rem 1.6rem;}
+  .rsvp-btn{padding:.7rem .5rem;font-size:.82rem;}
+  .f-input{font-size:1rem;padding:.7rem .8rem;}
+
+  /* Footer */
+  .footer-card{padding:2rem 1rem;}
+  .footer-mono{font-size:clamp(2.8rem,14vw,4.5rem);}
+
+  /* Envelope */
+  .envelope{width:260px;height:174px;}
+  .env-seal{width:44px;height:44px;font-size:1.5rem;}
+  .env-inner-name{font-size:1.7rem;}
+  .env-eyebrow{font-size:.6rem;letter-spacing:.28em;}
+  #env-overlay{gap:20px;}
+  #musicBtn{width:40px;height:40px;font-size:1.1rem;bottom:14px;right:14px;}
+}
+
+@media(max-width:380px){
+  .page{padding:16px 8px 40px;}
+  .main-content{padding:44px 16px 40px;}
+  .invite-name{font-size:clamp(2.6rem,15vw,3.5rem);}
+  .countdown{gap:3px;}
+  .cd-unit{padding:8px 9px;min-width:50px;}
+  .cd-num{font-size:1.3rem;}
+  .envelope{width:230px;height:155px;}
+  .env-seal{width:38px;height:38px;font-size:1.3rem;}
+}
+
+/* ══════════════════════════════════
+   ENVELOPE INTRO OVERLAY
+══════════════════════════════════ */
+#env-overlay{
+  position:fixed;inset:0;z-index:9999;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;
+  background:linear-gradient(150deg,#f8f3e8 0%,#ede5d0 55%,#f3ede0 100%);
+  transition:opacity .9s ease,transform .9s ease;
+}
+#env-overlay.env-closing{opacity:0;transform:scale(1.04);pointer-events:none;}
+
+.env-eyebrow{
+  font-family:'Scheherazade New','Amiri',serif;
+  font-size:clamp(.65rem,2vw,.8rem);
+  letter-spacing:.38em;text-transform:uppercase;
+  color:#8a7030;opacity:.8;
+}
+
+/* ── envelope container ── */
+.envelope{
+  width:320px;height:215px;position:relative;cursor:pointer;
+  transition:transform .25s ease,filter .25s ease;
+  filter:drop-shadow(0 18px 44px rgba(0,0,0,.14)) drop-shadow(0 4px 12px rgba(184,152,72,.18));
+}
+@media(max-width:400px){.envelope{width:240px;height:161px;}}
+.envelope:hover{transform:translateY(-5px);filter:drop-shadow(0 26px 52px rgba(0,0,0,.18)) drop-shadow(0 6px 16px rgba(184,152,72,.22));}
+.envelope:active{transform:translateY(-2px);}
+
+/* ── inner card (revealed when open) ── */
+.env-inner{
+  position:absolute;bottom:12px;left:12px;right:12px;
+  height:74%;
+  background:#fff;
+  border:1px solid rgba(184,152,72,.3);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+  z-index:1;
+  opacity:0;transform:translateY(20px);
+  transition:opacity .5s ease .45s,transform .6s ease .45s;
+}
+.envelope.open .env-inner{opacity:1;transform:translateY(-8px);}
+.env-inner-name{
+  font-family:'Shelles','Snell Roundhand','Pinyon Script',cursive;
+  font-size:2rem;color:var(--blue-deep,#3e5845);
+}
+.env-inner-date{
+  font-family:'Scheherazade New','Amiri',serif;
+  font-size:.72rem;letter-spacing:.1em;color:#8a7030;
+}
+
+/* ── envelope body face ── */
+.env-body{
+  position:absolute;inset:0;z-index:2;
+  background:linear-gradient(160deg,#fdf7ec 0%,#f5edd8 100%);
+  border:1.5px solid rgba(184,152,72,.55);
+  border-radius:2px;
+  overflow:hidden;
+}
+/* diagonal fold lines */
+.env-body::before{
+  content:'';position:absolute;inset:0;
+  background:
+    linear-gradient(135deg,rgba(184,152,72,.07) 49.8%,transparent 50%),
+    linear-gradient(225deg,rgba(184,152,72,.07) 49.8%,transparent 50%);
+  background-size:50.5% 100%,50.5% 100%;
+  background-position:0 0,100% 0;
+  background-repeat:no-repeat;
+}
+
+/* ── wax seal ── */
+.env-seal{
+  position:absolute;bottom:44%;left:50%;transform:translate(-50%,50%);
+  width:52px;height:52px;z-index:6;
+  background:radial-gradient(circle at 35% 30%,#d4a86a,#a06830);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Pinyon Script','Shelles',cursive;font-size:1.8rem;
+  color:rgba(255,255,255,.92);
+  box-shadow:0 3px 14px rgba(160,104,48,.45),inset 0 1px 3px rgba(255,255,255,.28);
+  transition:transform .35s ease .1s,opacity .35s ease .1s;
+}
+.envelope.open .env-seal{transform:translate(-50%,50%) scale(0);opacity:0;}
+
+/* ── top flap (SVG triangle) ── */
+.env-flap{
+  position:absolute;top:-1px;left:-1px;
+  width:calc(100% + 2px);
+  z-index:5;
+  transform-origin:top center;
+  transition:transform .88s cubic-bezier(.4,0,.2,1);
+}
+.env-flap svg{width:100%;display:block;}
+.envelope.open .env-flap{transform:perspective(900px) rotateX(-180deg);}
+
+/* ── hint text ── */
+.env-hint{
+  font-family:'Scheherazade New','Amiri',serif;
+  font-size:clamp(.75rem,2.5vw,.9rem);
+  color:#8a7030;letter-spacing:.12em;
+  display:flex;align-items:center;gap:8px;
+  animation:hintPulse 2.6s ease-in-out infinite;
+}
+@keyframes hintPulse{0%,100%{opacity:.6;transform:translateY(0);}50%{opacity:1;transform:translateY(-3px);}}
+.env-hint svg{animation:hintPulse 2.6s ease-in-out infinite;}
+
+/* ── floating music toggle button ── */
+#musicBtn{
+  position:fixed;bottom:20px;right:20px;z-index:8888;
+  width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+  background:rgba(184,152,72,.18);backdrop-filter:blur(8px);
+  color:#8a7030;font-size:1.3rem;
+  display:none;align-items:center;justify-content:center;
+  box-shadow:0 2px 12px rgba(184,152,72,.25);
+  transition:background .2s,transform .2s;
+}
+#musicBtn:hover{background:rgba(184,152,72,.3);transform:scale(1.08);}
+#musicBtn.paused::after{content:'⏸';}
+#musicBtn:not(.paused)::after{content:'♪';}
+</style>
+</head>
+<body>
+
+<!-- ════════════════════════════════
+     ENVELOPE INTRO SCREEN
+════════════════════════════════ -->
+<div id="env-overlay">
+  <p class="env-eyebrow">Nikoh To'yiga Taklif</p>
+
+  <div class="envelope" id="envelope" onclick="openEnvelope()">
+    <!-- inner card peek -->
+    <div class="env-inner">
+      <span class="env-inner-name">Abdulxamid</span>
+      <span class="env-inner-date">6 Iyun 2026 · 18:00</span>
+    </div>
+    <!-- envelope face -->
+    <div class="env-body"></div>
+    <!-- wax seal -->
+    <div class="env-seal">A</div>
+    <!-- top flap -->
+    <div class="env-flap">
+      <svg viewBox="0 0 320 140" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="flapGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#f0e8d2"/>
+            <stop offset="100%" stop-color="#e8dcc0"/>
+          </linearGradient>
+        </defs>
+        <polygon points="0,0 320,0 160,140" fill="url(#flapGrad)"/>
+        <polyline points="0,0 160,140 320,0" fill="none" stroke="rgba(184,152,72,.55)" stroke-width="1.5" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </div>
+
+  <p class="env-hint">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+    Konvertni oching
+  </p>
+</div>
+
+<!-- Background music -->
+<audio id="weddingMusic" loop preload="auto">
+  <source src="Vafodorim _ @Uzmusiqam.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Floating music toggle (shown after envelope opens) -->
+<button id="musicBtn" onclick="toggleMusic()" title="Musiqa"></button>
+
+<div class="page">
+
+<!-- ════════════════════════════════
+     CARD 1 — MAIN INVITATION
+════════════════════════════════ -->
+<div class="card main-card" id="card0">
+
+  <!-- Gold frame -->
+  <div class="gold-frame"></div>
+  <div class="frame-corner tl"></div>
+  <div class="frame-corner tr"></div>
+  <div class="frame-corner bl"></div>
+  <div class="frame-corner br"></div>
+
+
+  <!-- ══ MAIN CONTENT ══ -->
+  <div class="main-content">
+    <!-- Gold ornament line -->
+    <div class="gold-ornament">
+      <span class="line"></span>
+      <svg width="50" height="18" viewBox="0 0 50 18" fill="none">
+        <path d="M25 9 L0 9" stroke="#b89848" stroke-opacity=".5" stroke-width="1"/>
+        <path d="M25 9 L50 9" stroke="#b89848" stroke-opacity=".5" stroke-width="1"/>
+        <path d="M16 9 L20 5 L25 9 L20 13 Z" stroke="#b89848" fill="rgba(184,152,72,.15)" stroke-width=".8"/>
+        <path d="M25 9 L30 5 L34 9 L30 13 Z" stroke="#b89848" fill="rgba(184,152,72,.15)" stroke-width=".8"/>
+        <circle cx="8" cy="9" r="2" fill="#b89848" fill-opacity=".4"/>
+        <circle cx="42" cy="9" r="2" fill="#b89848" fill-opacity=".4"/>
+      </svg>
+      <span class="line"></span>
+    </div>
+
+    <p class="invite-label" style="margin-top:1.4rem;">Hurmatli Aziz Mehmonimiz</p>
+
+    <h1 class="invite-name">Abdulxamid</h1>
+    <p class="invite-event">Nikoh To'yi</p>
+
+    <!-- Gold ornament line -->
+    <div class="gold-ornament" style="margin-bottom:1.2rem;">
+      <span class="line"></span>
+      <svg width="30" height="14" viewBox="0 0 30 14" fill="none">
+        <circle cx="15" cy="7" r="3.5" fill="none" stroke="#b89848" stroke-opacity=".5" stroke-width="1"/>
+        <circle cx="15" cy="7" r="1.5" fill="#b89848" fill-opacity=".45"/>
+        <circle cx="5"  cy="7" r="2"   fill="#b89848" fill-opacity=".3"/>
+        <circle cx="25" cy="7" r="2"   fill="#b89848" fill-opacity=".3"/>
+      </svg>
+      <span class="line"></span>
+    </div>
+
+    <p class="invite-body">
+      Sizni farzandimiz <span class="name-highlight">Abdulxamid</span>ning<br/>
+      <em>«Nikoh» to'yi</em> munosabati bilan<br/>
+      yoziladigan dasturxonimizga<br/>
+      taklif etamiz.
+    </p>
+
+    <div class="date-block">
+      <div class="date-main">6 Iyun 2026 · Soat 18:00</div>
+      <div class="date-sub">Shanba kuni, kechqurun</div>
+    </div>
+
+    <div class="venue-block">
+      <p class="venue-label">Manzil</p>
+      <a href="https://maps.app.goo.gl/S22MYVxFKjLGmh489" target="_blank" rel="noopener" style="text-decoration:none;">
+        <p class="venue-name" style="cursor:pointer;">«Al Hayat» To'yxonasi · Shahrixon</p>
+      </a>
+    </div>
+
+    <!-- Gold ornament line -->
+    <div class="gold-ornament" style="margin:.4rem auto 1.2rem;">
+      <span class="line"></span>
+      <svg width="50" height="14" viewBox="0 0 50 14" fill="none">
+        <path d="M0 7 L18 7 M32 7 L50 7" stroke="#b89848" stroke-opacity=".4" stroke-width="1"/>
+        <path d="M20 7 L25 2 L30 7 L25 12 Z" stroke="#b89848" fill="rgba(184,152,72,.12)" stroke-width=".8"/>
+      </svg>
+      <span class="line"></span>
+    </div>
+
+    <div class="closing">
+      <span class="closing-by">Hurmat bilan,</span>
+      <span class="closing-name">Xudoyberdiyevlar Oilasi</span>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════
+     CARD 2 — COUNTDOWN
+════════════════════════════════ -->
+<div class="card" id="card1">
+  <div class="cd-card">
+   
+    <h2 class="sec-title">To'yga qadar</h2>
+    <div class="countdown">
+      <div class="cd-unit"><span class="cd-num" id="cd-d">00</span><span class="cd-lbl">Kun</span></div>
+      <span class="cd-sep">:</span>
+      <div class="cd-unit"><span class="cd-num" id="cd-h">00</span><span class="cd-lbl">Soat</span></div>
+      <span class="cd-sep">:</span>
+      <div class="cd-unit"><span class="cd-num" id="cd-m">00</span><span class="cd-lbl">Daqiqa</span></div>
+      <span class="cd-sep">:</span>
+      <div class="cd-unit"><span class="cd-num" id="cd-s">00</span><span class="cd-lbl">Soniya</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════
+     CARD 3 — DETAILS
+════════════════════════════════ -->
+<div class="card details-card" id="card2">
+  <div class="details-head">
+    <span class="sec-label">To'y tafsilotlari</span>
+    <h2 class="sec-title">Kun, Vaqt &amp; Joy</h2>
+  </div>
+  <div class="details-cols">
+    <div class="detail-col">
+      <div class="detail-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="3" y="4" width="18" height="18" rx="2.5"/>
+          <path d="M16 2v4M8 2v4M3 10h18"/>
+          <circle cx="12" cy="16" r="1.2" fill="currentColor"/>
+        </svg>
+      </div>
+      <p class="d-lbl">Sana</p>
+      <p class="d-val">6 Iyun 2026</p>
+      <p class="d-sub">Shanba</p>
+    </div>
+    <div class="detail-col">
+      <div class="detail-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 7v5l3.5 3.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <p class="d-lbl">Vaqt</p>
+      <p class="d-val">18:00</p>
+      <p class="d-sub">Kechqurun</p>
+    </div>
+    <div class="detail-col">
+      <div class="detail-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11z"/>
+          <circle cx="12" cy="10" r="2.5"/>
+        </svg>
+      </div>
+      <p class="d-lbl">Joy</p>
+      <p class="d-val">Al Hayat To'yxonasi</p>
+      <p class="d-sub">Shahrixon</p>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════
+     CARD 4 — VENUE
+════════════════════════════════ -->
+<div class="card" id="card3">
+  <div class="venue-card-layout">
+    <div class="venue-left">
+      <span class="v-tag">Manzil</span>
+      <h3 class="v-name">«Al Hayat» To'yxonasi</h3>
+      <p class="v-addr">Shahrixon shahri,<br/>Al Hayat to'yxonasi,<br/>Andijon viloyati, O'zbekiston</p>
+      <a class="v-link" href="https://maps.app.goo.gl/S22MYVxFKjLGmh489" target="_blank" rel="noopener">
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 22s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11z"/>
+          <circle cx="12" cy="11" r="2.5"/>
+        </svg>
+        Xaritada ko'rish
+      </a>
+    </div>
+    <a href="https://maps.app.goo.gl/S22MYVxFKjLGmh489" target="_blank" rel="noopener" style="display:contents;text-decoration:none;">
+    <div class="venue-map-area" style="cursor:pointer;">
+      <div class="map-pin-anim">
+        <svg width="28" height="36" viewBox="0 0 28 36" fill="none" style="position:relative;z-index:1">
+          <path d="M14 0C6.3 0 0 6.3 0 14c0 9.5 14 22 14 22S28 23.5 28 14C28 6.3 21.7 0 14 0z" fill="#5a8aaa" fill-opacity=".8"/>
+          <circle cx="14" cy="14" r="5" fill="#f0f7fc"/>
+        </svg>
+      </div>
+      <p class="map-text">Al Hayat To'yxonasi<br/>Shahrixon, Andijon</p>
+      <p style="font-family:'Scheherazade New','Amiri',serif;font-size:.72rem;color:var(--gold);margin-top:6px;opacity:.8;">Bosing — xaritada oching ↗</p>
+    </div>
+    </a>
+  </div>
+</div>
+
+<!-- ════════════════════════════════
+     CARD 6 — FOOTER
+════════════════════════════════ -->
+<div class="card footer-card" id="card5">
+  <div class="gold-ornament" style="margin-bottom:1.6rem;">
+    <span class="line"></span>
+    <svg width="60" height="18" viewBox="0 0 60 18" fill="none">
+      <path d="M0 9 L22 9 M38 9 L60 9" stroke="#b89848" stroke-opacity=".4" stroke-width="1"/>
+      <path d="M24 9 L30 3 L36 9 L30 15 Z" stroke="#b89848" fill="rgba(184,152,72,.1)" stroke-width=".8"/>
+    </svg>
+    <span class="line"></span>
+  </div>
+  <div class="footer-mono">Abdulxamid</div>
+  <p class="footer-fam">Xudoyberdiyevlar Oilasi</p>
+  <p class="footer-msg">Sizni to'yimizda ko'rishdan xursand bo'lamiz</p>
+  <div class="gold-ornament" style="margin-bottom:1.2rem;">
+    <span class="line"></span>
+    <svg width="30" height="14" viewBox="0 0 30 14" fill="none">
+      <circle cx="15" cy="7" r="3.5" fill="none" stroke="#b89848" stroke-opacity=".4" stroke-width="1"/>
+      <circle cx="15" cy="7" r="1.5" fill="#b89848" fill-opacity=".35"/>
+      <circle cx="5"  cy="7" r="2"   fill="#b89848" fill-opacity=".25"/>
+      <circle cx="25" cy="7" r="2"   fill="#b89848" fill-opacity=".25"/>
+    </svg>
+    <span class="line"></span>
+  </div>
+  <p class="footer-stamp">6 Iyun 2026 · Shahrixon · 18:00</p>
+</div>
+
+</div><!-- /page -->
+
+<script>
+/* ─── COUNTDOWN ─── */
+(function(){
+  const t = new Date('2026-06-06T18:00:00');
+  const p = n => String(n).padStart(2,'0');
+  function tick(){
+    const d = t - new Date();
+    if(d<=0){['cd-d','cd-h','cd-m','cd-s'].forEach(id=>document.getElementById(id).textContent='00');return;}
+    document.getElementById('cd-d').textContent = p(Math.floor(d/864e5));
+    document.getElementById('cd-h').textContent = p(Math.floor(d%864e5/36e5));
+    document.getElementById('cd-m').textContent = p(Math.floor(d%36e5/6e4));
+    document.getElementById('cd-s').textContent = p(Math.floor(d%6e4/1e3));
+  }
+  tick(); setInterval(tick,1000);
+})();
+
+/* ─── ENVELOPE + MUSIC ─── */
+function openEnvelope(){
+  var env = document.getElementById('envelope');
+  var overlay = document.getElementById('env-overlay');
+  var music = document.getElementById('weddingMusic');
+  var btn = document.getElementById('musicBtn');
+  if(env.classList.contains('open')) return;
+  env.classList.add('open');
+  music.play().catch(function(){});
+  btn.style.display = 'flex';
+  setTimeout(function(){
+    overlay.classList.add('env-closing');
+  }, 1500);
+  setTimeout(function(){
+    overlay.style.display = 'none';
+  }, 2400);
+}
+function toggleMusic(){
+  var music = document.getElementById('weddingMusic');
+  var btn = document.getElementById('musicBtn');
+  if(music.paused){ music.play(); btn.classList.remove('paused'); }
+  else { music.pause(); btn.classList.add('paused'); }
+}
+
+/* ─── CORNER DIAMONDS on non-main cards ─── */
+document.querySelectorAll('.card:not(.main-card)').forEach(function(card){
+  ['tl','tr','bl','br'].forEach(function(pos){
+    var d = document.createElement('div');
+    d.className = 'card-corner ' + pos;
+    card.appendChild(d);
+  });
+});
+
+/* ─── SCROLL REVEAL ─── */
+(function(){
+  const cards = document.querySelectorAll('.card');
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{ if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);} });
+  },{threshold:.1});
+  cards.forEach((c,i)=>{ c.style.transitionDelay=(i*.1)+'s'; io.observe(c); });
+  setTimeout(()=>document.getElementById('card0').classList.add('visible'),120);
+})();
+
+</script>
+</body>
+</html>
